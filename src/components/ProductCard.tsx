@@ -26,7 +26,7 @@ export function ProductCard({
       }`}
     >
       <div>
-        <div className="relative bg-[#F9F9FB] rounded-xl aspect-[4/3] overflow-hidden mb-4">
+        <div className="relative bg-white border border-gray-100 rounded-xl aspect-[4/3] overflow-hidden mb-4">
           <button
             type="button"
             onClick={() => onInspect(product)}
@@ -39,7 +39,7 @@ export function ProductCard({
                 alt={product.title}
                 referrerPolicy="no-referrer"
                 onError={() => setImgError(true)}
-                className="w-full h-full object-contain object-center p-1.5 transition-transform duration-300 group-hover:scale-[1.03]"
+                className="w-full h-full object-contain object-center p-2 transition-transform duration-300 group-hover:scale-[1.03]"
               />
             ) : (
               <div className="w-full h-full flex flex-col items-center justify-center p-4 text-[#DB2777]">

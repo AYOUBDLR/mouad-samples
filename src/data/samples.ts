@@ -49,7 +49,7 @@ export const SAMPLE_CATALOG: SampleProduct[] = [
     claimedCount: 309,
     remainingBoxes: 11,
     tag: 'LIMITED EDITION',
-    image: '/assets/products/01_sephora_favorites_bag.png',
+    image: '/src/assets/images/hq_sephora_favorites_1795913142061.jpg',
     notes: ['Best-Selling Minis', 'Striped Keepsake Bag', 'Full Routine'],
     description:
       'Curated multi-brand beauty discovery tote packed with mascara, lip glaze, setting mist, and skincare favorites.',
@@ -93,7 +93,7 @@ export const SAMPLE_CATALOG: SampleProduct[] = [
     claimedCount: 171,
     remainingBoxes: 6,
     tag: 'LIMITED EDITION',
-    image: '/assets/products/03_stanley_barbie.png',
+    image: '/src/assets/images/hq_stanley_barbie_1795913142057.jpg',
     notes: ['Collector Edition', 'Double-Wall Vacuum', 'Cup-Holder Fit'],
     description:
       'Limited-edition retro 80s collector Quencher tumbler finished in bold graphics with comfort-grip handle.',
@@ -115,7 +115,7 @@ export const SAMPLE_CATALOG: SampleProduct[] = [
     claimedCount: 379,
     remainingBoxes: 8,
     tag: 'LIMITED EDITION',
-    image: '/assets/products/04_valentino_born_in_roma.png',
+    image: '/src/assets/images/hq_valentino_roma_1795913142854.jpg',
     notes: ['Violet Leaf', 'Smoked Vetiver', 'Mineral Salt'],
     description:
       'Aromatic woody vetiver fragrance housed in iconic Rockstud glass with crisp sage and warm mineral notes.',
@@ -247,7 +247,7 @@ export const SAMPLE_CATALOG: SampleProduct[] = [
     claimedCount: 330,
     remainingBoxes: 9,
     tag: 'LIMITED EDITION',
-    image: '/assets/products/10_gucci_flora_jasmine.png',
+    image: '/src/assets/images/hq_gucci_flora_1795913144324.jpg',
     notes: ['Grandiflorum Jasmine', 'Mandarin Essence', 'Sandalwood'],
     description:
       'Radiant floral Eau de Parfum in lacquered turquoise glass bursting with jasmine and sweet mandarin.',
@@ -269,7 +269,7 @@ export const SAMPLE_CATALOG: SampleProduct[] = [
     claimedCount: 368,
     remainingBoxes: 8,
     tag: 'LIMITED EDITION',
-    image: '/assets/products/11_libre_eau_de_parfum.png',
+    image: '/src/assets/images/hq_ysl_libre_1795913144471.jpg',
     notes: ['French Lavender', 'Moroccan Orange Blossom', 'Warm Vanilla'],
     description:
       'Bold floral-amber signature balancing cool lavender essence with sensual orange blossom.',
@@ -555,7 +555,7 @@ export const SAMPLE_CATALOG: SampleProduct[] = [
     claimedCount: 246,
     remainingBoxes: 12,
     tag: 'LIMITED EDITION',
-    image: '/assets/products/24_laneige_berries_choco.png',
+    image: '/src/assets/images/hq_laneige_kisses_1795913148561.jpg',
     notes: ['Chocolate Lip Mask', 'Berry Glowy Balm', 'Vitamin C + Shea'],
     description:
       'Sweet limited-edition lip duo pairing rich Chocolate Sleeping Mask with Berry Lip Glowy Balm.',

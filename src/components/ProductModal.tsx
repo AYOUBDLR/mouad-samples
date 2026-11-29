@@ -40,7 +40,7 @@ export function ProductModal({ product, onClose }: ProductModalProps) {
         className="bg-white border border-gray-200 rounded-2xl max-w-3xl w-full overflow-hidden shadow-2xl grid grid-cols-1 md:grid-cols-2"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="relative bg-[#F9F9FB] aspect-[4/3] md:aspect-auto md:min-h-full flex items-center justify-center p-4">
+        <div className="relative bg-white border-b md:border-b-0 md:border-r border-gray-100 aspect-[4/3] md:aspect-auto md:min-h-full flex items-center justify-center p-5">
           {!imgError ? (
             <img
               src={product.image}
