@@ -1,0 +1,8 @@
+{
+  "name": "GLOWVAULT",
+  "description": "Choose a free beauty, fragrance, skincare, or lifestyle product with zero obligations — first-time visitors qualify for a complimentary item of their choice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
