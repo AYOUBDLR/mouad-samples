@@ -51,8 +51,8 @@ export function Navbar({
             }}
             className="font-display text-xl sm:text-2xl font-extrabold tracking-tight uppercase select-none whitespace-nowrap"
           >
-            <span className="text-[#111827]">GLOW</span>
-            <span className="text-[#DB2777]">VAULT</span>
+            <span className="text-[#111827]">FREE</span>
+            <span className="text-[#DB2777]">SAMPLES</span>
           </a>
 
           <div className="flex items-center gap-1 sm:gap-2">
@@ -118,8 +118,8 @@ export function Navbar({
             <div>
               <div className="flex items-center justify-between pb-5 border-b border-gray-100">
                 <span className="font-display text-lg font-extrabold tracking-tight uppercase">
-                  <span className="text-[#111827]">GLOW</span>
-                  <span className="text-[#DB2777]">VAULT</span>
+                  <span className="text-[#111827]">FREE</span>
+                  <span className="text-[#DB2777]">SAMPLES</span>
                 </span>
                 <button
                   type="button"

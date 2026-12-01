@@ -161,13 +161,13 @@ export default function App() {
       <footer className="border-t border-gray-200 bg-white">
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500">
           <div className="font-display text-sm font-extrabold uppercase tracking-tight">
-            <span className="text-[#111827]">GLOW</span>
-            <span className="text-[#DB2777]">VAULT</span>
+            <span className="text-[#111827]">FREE</span>
+            <span className="text-[#DB2777]">SAMPLES</span>
           </div>
           <p className="text-center">
             First-time visitors qualify for up to 2 complimentary products · Free tracked shipping · Zero card required
           </p>
-          <span>© 2026 GlowVault</span>
+          <span>© 2026 Free Samples</span>
         </div>
       </footer>
 
