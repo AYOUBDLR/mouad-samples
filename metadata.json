@@ -1,6 +1,6 @@
 {
-  "name": "GLOWVAULT",
-  "description": "Choose a free beauty, fragrance, skincare, or lifestyle product with zero obligations — first-time visitors qualify for a complimentary item of their choice.",
+  "name": "BrickRewards",
+  "description": "Enter for a chance to claim a $500 shopping spree reward. Open to eligible US residents ages 18 and older.",
   "requestFramePermissions": [],
   "majorCapabilities": [
     "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
